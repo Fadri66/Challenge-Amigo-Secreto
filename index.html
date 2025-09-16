@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amigo Secreto</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    <div class="header">
+        <h1>Amigo Secreto</h1>
+        <img src="./assets/amigo-secreto.png" alt="amigo-secreto">
+    </div> 
+    <div class="main" id="mainDiv">
+        <h2 class="subtitulo" id="subtitulo">Digite el nombre de sus amigos</h2>
+        <div class="adicionar" id="adicionarNombre">
+            <input type="text" id="nombreInput" placeholder="Digite un nombre">
+            <button id="botonAgregar">Añadir</button>
+        </div>
+
+	<p id="repetido"></p>
+
+	<table class="listaNombres" id="listaNombres">
+            <tbody id="cuerpoTabla">
+            </tbody>
+	</table>
+	
+	<h3 id="amigoSorteado"></h3>
+	
+        <div class="sortear" id="play">
+            <button id="botonSortear"><img src="./assets/play.png" alt="play">Sortear amigo</button>
+        </div>
+        
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>

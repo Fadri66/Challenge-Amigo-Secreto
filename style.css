@@ -1,0 +1,122 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #FAF3E4;
+    }
+
+.header{
+    background-color: #3A5AFE;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 300px;
+}
+
+.header h1{
+    font-family: 'Times New Roman', serif;
+    font-weight: bold;
+    font-style: italic;
+    color: white;
+    font-size: 40px;
+}
+
+.header img{
+    height: 200px;
+    width: auto;
+}
+
+.main{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+h2{
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    font-size: 25px;
+    color: #3A5AFE;
+}
+
+h3{
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    font-size: 25px;
+    color: #25D366;
+}
+
+p{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    color: red;
+}
+
+.listaNombres{
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    font-size: 15px;
+    color: #3A5AFE;
+    list-style-type: none;
+    padding-left: 0;
+}
+
+.cierreEliminar{
+    display: flex;
+    width: 30px;    
+    cursor: pointer;
+}
+
+.cierreEliminar:hover {
+    opacity: 0.7; /* Efecto hover opcional */
+    
+}
+
+.adicionar{
+    border: 2px solid #333;
+    border-radius: 50px;
+    box-shadow: 2px 2px 6px rgba(0, 0, 0, 0.3);
+    display: flex;
+}
+
+.adicionar input{
+    border: none;
+    padding: 10px 15px;
+    font-size: 14px;
+    outline: none;
+    border-radius: 50px 0 0 50px;
+}
+
+.adicionar button{
+    border: none;
+    background-color: #b0b0b0;
+    padding: 10px 20px;
+    font-size: 14px;
+    border-radius: 0 50px 50px 0;
+    cursor: pointer;
+}
+
+.adicionar button:hover{
+    background-color: #999;
+}
+
+.sortear{
+    padding-top: 50px;
+}
+
+.sortear button{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    width: 200px;
+    border-radius: 50px;
+    background-color: #E84E14;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 13px;
+    padding: 5px 15px;
+    cursor: pointer;
+}
+
+.sortear img{
+    height: 30px;
+}
